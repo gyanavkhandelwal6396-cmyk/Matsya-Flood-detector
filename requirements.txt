@@ -1,0 +1,16 @@
+pandas
+requests
+joblib
+matplotlib
+cdsapi
+xarray
+numpy
+rasterio
+folium
+geopandas
+gunicorn
+flask
+Flask-Cors
+matplotlib
+scikit-learn
+PyYAML
